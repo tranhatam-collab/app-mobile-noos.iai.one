@@ -27,6 +27,13 @@
       "favicon": "./assets/favicon.png",
       "bundler": "metro"
     },
-    "plugins": []
+    "plugins": [],
+    "extra": {
+      "NOOS_BASE_URL": "https://api.noos.iai.one/v1",
+      "NOOS_DEFAULT_TARGET_TWIN_ID": "operator_twin_local_001",
+      "NOOS_ACTOR_TYPE": "operator",
+      "NOOS_ROUTE_MODE": "realtime",
+      "NOOS_SIM_MARS_LATENCY_MS": 0
+    }
   }
 }

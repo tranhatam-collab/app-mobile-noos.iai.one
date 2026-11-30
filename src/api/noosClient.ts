@@ -1,4 +1,4 @@
-import * as Constants from "expo-constants";
+import Constants from "expo-constants";
 import type {
   ConsentChain,
   EvidenceRecord,
@@ -20,9 +20,8 @@ type ActorType = "operator" | "service" | "device";
 
 function getExtra(): Record<string, unknown> {
   // Expo provides extra via app.json -> expo.extra
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  const extra = (Constants.expoConfig?.extra ?? {}) as any;
-  return (extra ?? {}) as Record<string, unknown>;
+  const extra = (Constants.expoConfig?.extra ?? {}) as Record<string, unknown>;
+  return extra ?? {};
 }
 
 function getString(key: string, fallback: string): string {

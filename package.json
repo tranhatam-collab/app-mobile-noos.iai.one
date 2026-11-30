@@ -8,7 +8,9 @@
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web",
-    "lint": "tsc --noEmit"
+    "lint": "tsc --noEmit",
+    "e2e:local": "npx --yes tsx scripts/e2e-local-harness.ts",
+    "ci": "npm run lint && npm run e2e:local"
   },
   "dependencies": {
     "@react-navigation/bottom-tabs": "^7.2.0",
